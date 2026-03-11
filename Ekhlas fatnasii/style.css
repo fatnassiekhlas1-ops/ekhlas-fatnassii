@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f6f3fb;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.cv {
+    background: white;
+    width: 100%;
+    max-width: 850px;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #d6c6f0;
+    margin-bottom: 12px;
+}
+
+h1 {
+    margin: 8px 0 4px;
+    font-size: 24px;
+    color: #6a1b9a;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+/* Contact */
+.contact-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    background: #efe7fb;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.contact-item a {
+    text-decoration: none;
+    color: #6a1b9a;
+}
+
+.contact-item i {
+    margin-right: 6px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #6a1b9a;
+    border-bottom: 2px solid #d6c6f0;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+/* Boxes */
+.box {
+    background: #f4effd;
+    padding: 13px;
+    border-radius: 15px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.box span {
+    font-size: 12px;
+    color: gray;
+}
+
+/* Lists */
+.skills {
+    padding-left: 18px;
+    font-size: 14px;
+}
